@@ -5,5 +5,9 @@ Here everything will be documented.
 - [ ] Landing page
 - [ ] Matching Interface
 - [ ] Profile Management
-- [X] Login / Registration Page
+- [ ] Login / Registration Page
 - [ ] Chat Page
+
+## Login / Registration Page
+I want to remeber these things:
+- [ ] Delete "Jeroen is een peanis" from login.html
