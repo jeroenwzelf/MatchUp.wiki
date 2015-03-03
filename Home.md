@@ -5,5 +5,5 @@ Here everything will be documented.
 - [ ] Landing page
 - [ ] Matching Interface
 - [ ] Profile Management
-- [ ] Login / Registration Page
+- [X] Login / Registration Page
 - [ ] Chat Page
