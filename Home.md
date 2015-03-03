@@ -7,7 +7,3 @@ Here everything will be documented.
 - [ ] Profile Management
 - [ ] Login / Registration Page
 - [ ] Chat Page
-
-## Login / Registration Page *(Stef)*
-I want to remeber these things:
-- [ ] Delete "Jeroen is een peanis" from login.html
