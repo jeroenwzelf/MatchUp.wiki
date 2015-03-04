@@ -1,5 +1,5 @@
 ## Landing Page *(Jeroen)*
-// TODO
+### Todo
 - [ ] Top Navbar
   - [ ] Make small logo for Home link
   - [x] Sign up must go to the right
@@ -20,3 +20,12 @@
   - [X] Update logo, fade on match-sticks
   - [ ] Fix indention in all codes
   - [ ] Add more comments in all codes
+
+### Using:
+* index.html
+* css/one-page-wonder.css
+* img/LogoHeader.png
+* img/headerbg_1900x500.png
+* img/background.jpg
+* img/YesorNo_500x500.png
+* img/FB_500x500.png
