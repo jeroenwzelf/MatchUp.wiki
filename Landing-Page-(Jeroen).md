@@ -1,4 +1,3 @@
-## Landing Page *(Jeroen)*
 ### Todo
 - [ ] Top Navbar
   - [x] Make small logo for Home link
