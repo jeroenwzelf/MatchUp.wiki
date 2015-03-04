@@ -18,3 +18,5 @@
 - [ ] Misc
   - [X] Add Logo
   - [X] Update logo, fade on match-sticks
+  - [ ] Fix indention in all codes
+  - [ ] Add more comments in all codes
