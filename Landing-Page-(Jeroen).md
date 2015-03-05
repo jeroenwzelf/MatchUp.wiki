@@ -1,9 +1,9 @@
 ### Todo
-- [ ] Top Navbar
+- [X] Top Navbar
   - [x] Make small logo for Home link
   - [x] Sign up must go to the right
   - [x] All other pages must go left (after home)
-  - [ ] Fix links to other pages
+  - [X] Fix links to other pages
 - [x] Concept Featurette
   - [x] Add text (explanation of concept)
   - [x] Add image
@@ -12,9 +12,9 @@
   - [x] Add text
   - [x] Add image
   - [x] Improve image (add minimalistic art for a match for yourself)
-- [ ] Author Featurette
-  - [ ] Add individual author text (who are we?)
-  - [ ] Add individual author images (maybe add profiles?)
+- [X] Author Featurette
+  - [X] Add individual author text (who are we?)
+  - [X] Add individual author images (maybe add profiles?)
 - [ ] Misc
   - [x] Add Logo
   - [X] Update logo, fade on match-sticks
