@@ -3,6 +3,7 @@ The matching interface contains 4 visual parts:
 - Matching symbol
 - Disapprove symbol
 - Description
+
 The rest is integrated by general CSS
 
 ### Todo
