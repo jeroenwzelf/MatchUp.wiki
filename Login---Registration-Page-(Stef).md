@@ -1,2 +1,2 @@
 I want to remeber these things:
-- [ ] Delete "Jeroen is een peanis" from login.html
+- [X] Delete "Jeroen is een peanis" from login.html
