@@ -1,5 +1,3 @@
-
-***
 The matching interface contains 4 visual parts:
 - Img's
 - Matching symbol
